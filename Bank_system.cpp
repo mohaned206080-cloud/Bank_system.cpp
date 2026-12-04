@@ -1,14 +1,14 @@
 #include <bits/stdc++.h>
 using namespace std;
 class Account {
-    private:
+private:
     double balance;
-    public:
+public:
     Account() {
         balance=0;
 
     }
-     void deposit() {
+    void deposit() {
         double amount;
         cout<<"Enter amount to deposit: ";
         cin>>amount;
@@ -34,14 +34,14 @@ class Account {
     }
     void showbalance() {
         cout<<"Current balance:  "<<balance<<" EGP"<<endl;
-        }
-    };
+    }
+};
 int main() {
     Account a;
     int choice;
-    cout<<"=== Bank System ==="<<endl;
-    cout<<"1. Deposit\n2. Withdraw\n3. Check Balance\n4. Exit"<<endl;
     while (choice) {
+        cout<<"=== Bank System ==="<<endl;
+        cout<<"1. Deposit\n2. Withdraw\n3. Check Balance\n4. Exit"<<endl;
         cout<<"Enter your choice: ";
         cin>>choice;
         cout<<endl;
